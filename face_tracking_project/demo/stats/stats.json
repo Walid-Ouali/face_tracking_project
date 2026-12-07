@@ -1,0 +1,30 @@
+{
+  "images_totales": 250,
+  "duree_s": 10.0,
+  "personnes_differentes": 3,
+  "max_visages_simultanes": 3,
+  "images_avec_visage_pct": 96.0,
+  "par_identifiant": {
+    "1": {
+      "premiere_image": 10,
+      "derniere_image": 249,
+      "images": 240,
+      "secondes_a_l_ecran": 9.6,
+      "taille_moyenne_px": 78.5
+    },
+    "2": {
+      "premiere_image": 20,
+      "derniere_image": 249,
+      "images": 135,
+      "secondes_a_l_ecran": 5.4,
+      "taille_moyenne_px": 78.1
+    },
+    "3": {
+      "premiere_image": 165,
+      "derniere_image": 249,
+      "images": 85,
+      "secondes_a_l_ecran": 3.4,
+      "taille_moyenne_px": 77.7
+    }
+  }
+}

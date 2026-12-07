@@ -1,0 +1,9 @@
+Durée analysée          : 10.0 s (250 images)
+Personnes différentes   : 3
+Max visages simultanés  : 3
+Images avec un visage   : 96.0 %
+
+ID   à l'écran   de l'image  à l'image   taille moy.
+1      9.60 s          10         249      78.5 px
+2      5.40 s          20         249      78.1 px
+3      3.40 s         165         249      77.7 px
